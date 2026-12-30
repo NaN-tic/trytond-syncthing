@@ -45,3 +45,25 @@ msgstr "Syncthing només es pot activar a les categories arrel sincronitzades."
 msgctxt "model:syncthing.device,name:"
 msgid "Syncthing Device"
 msgstr "Dispositiu Syncthing"
+
+msgctxt "help:syncthing.device,addresses:"
+msgid "One Syncthing address per line. Use 'dynamic' for discovery."
+msgstr ""
+"Una adreça de Syncthing per línia. Utilitza «dynamic» per a la detecció "
+"automàtica."
+
+msgctxt "model:ir.rule.group,name:rule_group_device_user"
+msgid "Own Syncthing Devices"
+msgstr "Dispositius propis de Syncthing"
+
+msgctxt "model:syncthing.configuration,string:"
+msgid "Syncthing Configuration"
+msgstr "Configuració de Syncthing"
+
+msgctxt "model:syncthing.device,string:"
+msgid "Syncthing Device"
+msgstr "Dispositiu de Syncthing"
+
+msgctxt "view:res.user:"
+msgid "Syncthing"
+msgstr "Syncthing"
