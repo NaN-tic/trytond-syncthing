@@ -41,3 +41,29 @@ msgstr "Un identificador de dispositivo Syncthing solo se puede registrar una ve
 msgctxt "model:ir.message,text:msg_syncthing_synchronized_root"
 msgid "Syncthing can be enabled only on synchronized root categories."
 msgstr "Syncthing solo se puede activar en las categorías raíz sincronizadas."
+
+msgctxt "help:syncthing.device,addresses:"
+msgid "One Syncthing address per line. Use 'dynamic' for discovery."
+msgstr ""
+"Una dirección de Syncthing por línea. Use «dynamic» para la detección "
+"automática."
+
+msgctxt "model:ir.rule.group,name:rule_group_device_user"
+msgid "Own Syncthing Devices"
+msgstr "Dispositivos propios de Syncthing"
+
+msgctxt "model:syncthing.configuration,string:"
+msgid "Syncthing Configuration"
+msgstr "Configuración de Syncthing"
+
+msgctxt "model:syncthing.device,name:"
+msgid "Syncthing Device"
+msgstr "Dispositivo de Syncthing"
+
+msgctxt "model:syncthing.device,string:"
+msgid "Syncthing Device"
+msgstr "Dispositivo de Syncthing"
+
+msgctxt "view:res.user:"
+msgid "Syncthing"
+msgstr "Syncthing"
